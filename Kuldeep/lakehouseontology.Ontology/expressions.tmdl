@@ -1,0 +1,9 @@
+expression 'DirectQuery to AS - d66779c6-36f1-4577-bce8-d86af7213e55/ea2eb742-77db-44ef-8852-3f916845cc20' =
+		let
+		    Source = AnalysisServices.Database("powerbi://api.powerbi.com/v1.0/myorg/WORKSPACE_NAME_PLACEHOLDER", "lakehousesematic"),
+		    Cubes = Table.Combine(Source[Data]),
+		    Cube = Cubes{[Id="Model", Kind="Cube"]}[Data]
+		in
+		    Cube
+	lineageTag: c973fb77-c46d-45a2-a142-1e70fdc00fac
+

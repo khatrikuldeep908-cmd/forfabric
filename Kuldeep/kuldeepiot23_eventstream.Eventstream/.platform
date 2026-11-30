@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Eventstream",
+    "displayName": "kuldeepiot23_eventstream"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "798a51da-b3e7-b56c-48f7-e35b8b28563e"
+  }
+}

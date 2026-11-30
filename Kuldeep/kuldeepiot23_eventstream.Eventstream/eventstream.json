@@ -1,0 +1,171 @@
+{
+  "sources": [
+    {
+      "id": "7afac31c-1e68-4559-b2f3-c7115639c62e",
+      "name": "azure-iot-hub",
+      "type": "AzureIoTHub",
+      "properties": {
+        "dataConnectionId": "27848b2e-a01e-428a-99a8-107111424768",
+        "consumerGroupName": "$Default",
+        "inputSerialization": {
+          "type": "Json",
+          "properties": {
+            "encoding": "UTF8"
+          }
+        }
+      }
+    }
+  ],
+  "destinations": [
+    {
+      "id": "6bf3012d-fca7-4a4f-a109-434ab48d4dd8",
+      "name": "Eventhouse",
+      "type": "Eventhouse",
+      "properties": {
+        "dataIngestionMode": "ProcessedIngestion",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "itemId": "55f730fe-7e78-a14e-4596-ccd0ab16ac2c",
+        "databaseName": "kuleventhouse",
+        "tableName": "iottable1",
+        "inputSerialization": {
+          "type": "Json",
+          "properties": {
+            "encoding": "UTF8"
+          }
+        }
+      },
+      "inputNodes": [
+        {
+          "name": "kuldeepiot23_eventstream-stream"
+        }
+      ],
+      "inputSchemas": [
+        {
+          "name": "kuldeepiot23_eventstream-stream",
+          "schema": {
+            "columns": [
+              {
+                "name": "messageId",
+                "type": "BigInt",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "deviceId",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "temperature",
+                "type": "Float",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "humidity",
+                "type": "Float",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "EventProcessedUtcTime",
+                "type": "DateTime",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "PartitionId",
+                "type": "BigInt",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "EventEnqueuedUtcTime",
+                "type": "DateTime",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "IoTHub",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "MessageId",
+                    "type": "Record",
+                    "fields": [],
+                    "items": null
+                  },
+                  {
+                    "name": "CorrelationId",
+                    "type": "Record",
+                    "fields": [],
+                    "items": null
+                  },
+                  {
+                    "name": "ConnectionDeviceId",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "ConnectionDeviceGenerationId",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "EnqueuedTime",
+                    "type": "DateTime",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "StreamId",
+                    "type": "Record",
+                    "fields": [],
+                    "items": null
+                  }
+                ],
+                "items": null
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "f77706e8-a2e9-431c-9508-0c4d2ca2b947",
+      "name": "4488d1cd-003d-40d7-ba94-2699e80eb30f",
+      "type": "Eventhouse",
+      "properties": {
+        "dataIngestionMode": "DirectIngestion",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "itemId": "55f730fe-7e78-a14e-4596-ccd0ab16ac2c",
+        "tableName": "iottable1",
+        "connectionName": "kuldeepiot23_eventstream_nfoiy6",
+        "mappingRuleName": "iottable1_mapping"
+      },
+      "inputNodes": [
+        {
+          "name": "kuldeepiot23_eventstream-stream"
+        }
+      ]
+    }
+  ],
+  "streams": [
+    {
+      "id": "7c828ca1-c676-45a6-9a47-43ed1082c9af",
+      "name": "kuldeepiot23_eventstream-stream",
+      "type": "DefaultStream",
+      "properties": {},
+      "inputNodes": [
+        {
+          "name": "azure-iot-hub"
+        }
+      ]
+    }
+  ],
+  "operators": [],
+  "compatibilityLevel": "1.1"
+}

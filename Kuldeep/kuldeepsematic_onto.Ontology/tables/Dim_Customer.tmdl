@@ -1,0 +1,70 @@
+table Dim_Customer
+	lineageTag: 82585ad6-024e-4b7a-9fcf-584aea7e572c
+	sourceLineageTag: 31d62e68-13a7-46f2-aa82-18ebf0cdb70d
+
+	column CustomerID
+		dataType: int64
+		lineageTag: 28a9a045-8141-41e5-b3bb-57fe329d2e73
+		sourceLineageTag: 1ba09c64-f115-450f-8ded-0e58f837f43a
+		sourceColumn: CustomerID
+
+	column 'CustomerName.1'
+		dataType: string
+		lineageTag: 6dcfc0d2-7ca4-4200-a0a9-b3334419757d
+		sourceLineageTag: dbf4aa67-f35a-47dc-901b-2b9639520090
+		sourceColumn: CustomerName.1
+
+	column 'CustomerName.2'
+		dataType: string
+		lineageTag: a27cde45-ce71-4af0-b4ce-c09015a0cbf7
+		sourceLineageTag: cd626526-15c1-4e74-9145-c4f215995307
+		sourceColumn: CustomerName.2
+
+	column DateOfBirth
+		dataType: dateTime
+		lineageTag: db926a01-e138-4712-a5ee-23bc79841982
+		sourceLineageTag: fa9e1e54-be67-4b4f-ab53-6570853340e5
+		sourceColumn: DateOfBirth
+
+	column Status
+		dataType: string
+		lineageTag: 58200b7d-90ed-4a3f-b868-4b7be61b4b3a
+		sourceLineageTag: 2f604fde-2fa3-46af-afb9-47d59cee540f
+		sourceColumn: Status
+
+	column ContactNo
+		dataType: string
+		lineageTag: 184b9ffc-298c-4338-816c-9506b593966d
+		sourceLineageTag: 7ae1a2ac-d9a7-421b-9918-608798ed2ae0
+		sourceColumn: ContactNo
+
+	column Year
+		dataType: int64
+		lineageTag: 814559e2-d777-4804-8451-d5353a58f844
+		sourceLineageTag: 4e257266-eec6-49bd-89c6-b813934a4797
+		sourceColumn: Year
+
+	column memo1
+		dataType: string
+		lineageTag: ba4b3ec4-db6d-4970-afe8-74e50369b671
+		sourceLineageTag: 03771411-2edd-45f9-803d-5573412361f9
+		sourceColumn: memo1
+
+	partition Dim_Customer-partition = entity
+		mode: directQuery
+		source
+			entityName: Dim_Customer
+			expressionSource: 'DirectQuery to AS - d66779c6-36f1-4577-bce8-d86af7213e55/97aad326-f0a9-4fec-a362-7119cc7e898a'
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = cc7e898a-7119-a362-4fec-f0a997aad326
+
+		annotation ONT_ItemKind = SemanticModel
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_PinnedAtUtc = 2026-11-24T09:48:30.5027867+00:00
+

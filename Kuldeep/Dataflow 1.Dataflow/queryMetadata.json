@@ -1,0 +1,39 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "Dataflow 1",
+  "queryGroups": [],
+  "documentLocale": "en-GB",
+  "queriesMetadata": {
+    "Customer": {
+      "queryId": "237c5c81-a2ab-4b8c-97df-241124f49f39",
+      "queryName": "Customer"
+    },
+    "Customer_DataDestination": {
+      "queryId": "b7ad71d3-a0d0-42b6-b21b-2d6fbabb5800",
+      "queryName": "Customer_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "DefaultDestination": {
+      "queryId": "6a83206f-74ff-4067-a79c-f8eed95fd341",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "kuldbser555.database.windows.net;db1",
+      "kind": "SQL",
+      "connectionId": "{\"ClusterId\":\"a8303f7a-c226-4116-b1c4-7f5c6445b296\",\"DatasourceId\":\"626b8c52-995c-4389-86f0-20334931f8e6\"}"
+    },
+    {
+      "path": "Warehouse",
+      "kind": "Warehouse",
+      "connectionId": "{\"ClusterId\":\"a8303f7a-c226-4116-b1c4-7f5c6445b296\",\"DatasourceId\":\"a95879c4-d7a0-427a-a235-6bc304827da4\"}"
+    }
+  ]
+}

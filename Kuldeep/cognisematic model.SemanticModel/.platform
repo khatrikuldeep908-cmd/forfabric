@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "cognisematic model"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "83c2f4fa-0c50-a8fa-43db-5614bfc8bd6b"
+  }
+}

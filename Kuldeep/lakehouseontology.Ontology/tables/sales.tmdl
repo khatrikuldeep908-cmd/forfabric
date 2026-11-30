@@ -1,0 +1,76 @@
+table sales
+	lineageTag: e3b5ef6f-2f57-4530-9c41-cf03a189c1be
+	sourceLineageTag: 53d220b5-1762-42d5-a472-f19ac4d3c79d
+
+	column SalesOrderNumber
+		dataType: string
+		lineageTag: 134d6df7-afe5-4620-8a9b-dabace361b9c
+		sourceLineageTag: 365dc394-1cfd-4d41-9504-e4d6fa8302a3
+		sourceColumn: SalesOrderNumber
+
+	column SalesOrderLineNumber
+		dataType: int64
+		lineageTag: abc3242d-131a-4115-bcac-3a05651cfbf3
+		sourceLineageTag: d808fd76-9942-4b16-9cb5-caaeb439fe9f
+		sourceColumn: SalesOrderLineNumber
+
+	column OrderDate
+		dataType: dateTime
+		lineageTag: 864471c6-df7a-4b94-a6da-de42bb41ba29
+		sourceLineageTag: 83f76d32-4e2f-43e2-977e-9bc194f473f6
+		sourceColumn: OrderDate
+
+	column CustomerName
+		dataType: string
+		lineageTag: 3d2c59e1-2cab-42ca-bb92-501adb2e466c
+		sourceLineageTag: b65bee47-ac5d-428d-b495-f432d46a0b0a
+		sourceColumn: CustomerName
+
+	column EmailAddress
+		dataType: string
+		lineageTag: 7227ac57-043b-4f9f-b30f-d9a9613c7d3a
+		sourceLineageTag: 7134261c-8f79-4c45-bf1f-f456f57163fb
+		sourceColumn: EmailAddress
+
+	column Item
+		dataType: string
+		lineageTag: 6b2d2866-7525-4b9d-9a37-b85919352359
+		sourceLineageTag: 4b79168f-3f49-4720-acd0-8d038a513af7
+		sourceColumn: Item
+
+	column Quantity
+		dataType: int64
+		lineageTag: 8319b508-fe14-462a-b275-ba628ae865ea
+		sourceLineageTag: fee87e3f-7116-4979-b062-8952b8edac9f
+		sourceColumn: Quantity
+
+	column UnitPrice
+		dataType: double
+		lineageTag: c3df2c2f-d306-4e65-9f7b-89acc92f0a50
+		sourceLineageTag: 70830cf3-9082-4255-b274-38762bbb54a6
+		sourceColumn: UnitPrice
+
+	column TaxAmount
+		dataType: double
+		lineageTag: e9cf7dbf-5cb8-4df8-bb75-95f857ffee28
+		sourceLineageTag: 3201a263-6619-4a19-b24a-a4fa91a7f95c
+		sourceColumn: TaxAmount
+
+	partition sales-partition = entity
+		mode: directQuery
+		source
+			entityName: sales
+			expressionSource: 'DirectQuery to AS - d66779c6-36f1-4577-bce8-d86af7213e55/ea2eb742-77db-44ef-8852-3f916845cc20'
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 6845cc20-3f91-8852-44ef-77dbea2eb742
+
+		annotation ONT_ItemKind = SemanticModel
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_PinnedAtUtc = 2026-11-24T10:55:48.0527193+00:00
+

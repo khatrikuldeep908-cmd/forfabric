@@ -1,0 +1,9 @@
+// KQL script
+// Use management commands in this script to configure your database items, such as tables, functions, materialized views, and more.
+
+
+.create-merge table iottable1 (messageId:long, deviceId:string, temperature:real, humidity:real, EventProcessedUtcTime:datetime, PartitionId:long, EventEnqueuedUtcTime:datetime, IoTHub:dynamic, messageId_1:string, PartitionId_1:string) 
+.create-or-alter table iottable1 ingestion json mapping 'iottable1_mapping'
+```
+[{"Properties":{"Path":"$['deviceId']"},"column":"deviceId","datatype":""},{"Properties":{"Path":"$['temperature']"},"column":"temperature","datatype":""},{"Properties":{"Path":"$['humidity']"},"column":"humidity","datatype":""},{"Properties":{"Path":"$['EventProcessedUtcTime']"},"column":"EventProcessedUtcTime","datatype":""},{"Properties":{"Path":"$['EventEnqueuedUtcTime']"},"column":"EventEnqueuedUtcTime","datatype":""},{"Properties":{"Path":"$['IoTHub']"},"column":"IoTHub","datatype":""},{"Properties":{"Path":"$['messageId']"},"column":"messageId_1","datatype":""},{"Properties":{"Path":"$['PartitionId']"},"column":"PartitionId_1","datatype":""}]
+```

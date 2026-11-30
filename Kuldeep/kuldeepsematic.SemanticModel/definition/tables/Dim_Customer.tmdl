@@ -1,0 +1,86 @@
+table Dim_Customer
+	lineageTag: 31d62e68-13a7-46f2-aa82-18ebf0cdb70d
+	sourceLineageTag: [dbo].[Dim_Customer]
+
+	column CustomerID
+		dataType: int64
+		formatString: 0
+		lineageTag: 1ba09c64-f115-450f-8ded-0e58f837f43a
+		sourceLineageTag: CustomerID
+		summarizeBy: count
+		sourceColumn: CustomerID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'CustomerName.1'
+		dataType: string
+		lineageTag: dbf4aa67-f35a-47dc-901b-2b9639520090
+		sourceLineageTag: CustomerName.1
+		summarizeBy: none
+		sourceColumn: CustomerName.1
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'CustomerName.2'
+		dataType: string
+		lineageTag: cd626526-15c1-4e74-9145-c4f215995307
+		sourceLineageTag: CustomerName.2
+		summarizeBy: none
+		sourceColumn: CustomerName.2
+
+		annotation SummarizationSetBy = Automatic
+
+	column DateOfBirth
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: fa9e1e54-be67-4b4f-ab53-6570853340e5
+		sourceLineageTag: DateOfBirth
+		summarizeBy: none
+		sourceColumn: DateOfBirth
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status
+		dataType: string
+		lineageTag: 2f604fde-2fa3-46af-afb9-47d59cee540f
+		sourceLineageTag: Status
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column ContactNo
+		dataType: string
+		lineageTag: 7ae1a2ac-d9a7-421b-9918-608798ed2ae0
+		sourceLineageTag: ContactNo
+		summarizeBy: none
+		sourceColumn: ContactNo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 4e257266-eec6-49bd-89c6-b813934a4797
+		sourceLineageTag: Year
+		summarizeBy: sum
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column memo1
+		dataType: string
+		lineageTag: 03771411-2edd-45f9-803d-5573412361f9
+		sourceLineageTag: memo1
+		summarizeBy: none
+		sourceColumn: memo1
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Customer = entity
+		mode: directLake
+		source
+			entityName: Dim_Customer
+			schemaName: dbo
+			expressionSource: 'DirectLake - dw1'
+

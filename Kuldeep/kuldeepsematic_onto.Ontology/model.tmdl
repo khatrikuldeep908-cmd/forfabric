@@ -1,0 +1,6 @@
+model Model
+
+ref table Dim_Customer
+
+ref namespace default
+

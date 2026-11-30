@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "kuldeepsematic"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "cc7e898a-7119-a362-4fec-f0a997aad326"
+  }
+}

@@ -1,0 +1,7 @@
+model Model
+
+ref table sales
+ref table product
+
+ref namespace default
+
